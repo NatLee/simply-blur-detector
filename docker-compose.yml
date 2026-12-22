@@ -1,5 +1,5 @@
 # docker compose up                         train, save model/model.h5, draw outputs/results.png
-# docker compose run --rm detector <command> generate | train | predict | export | run (see README)
+# docker compose run --rm detector <command> generate | train | predict | export | run (see docs/usage.md)
 # docker compose run --rm detector-gpu train  the same on an NVIDIA GPU (needs the NVIDIA Container Toolkit)
 services:
   detector:
